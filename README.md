@@ -60,6 +60,10 @@ To sketch the given drawing with dimensions and create a 3D glass model using Au
 
 ![Ex 4.2 drawing sheet](assets/ex-4.2-output.png)
 
+### Reference Sketch and 3D Model
+
+![Dimensioned glass profile and rendered 3D model](assets/ex-4.2-reference-model.png)
+
 ### Title Block
 
 ![Drawing title block](assets/ex-4.2-titleblock.png)
@@ -67,3 +71,4 @@ To sketch the given drawing with dimensions and create a 3D glass model using Au
 ## RESULT
 
 Thus, the given glass drawing was successfully sketched and drafted into a 3D model using Autodesk Fusion 360.
+
